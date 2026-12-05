@@ -23,7 +23,7 @@ BrewSight AR anchors gentle, additive-friendly spatial pouring cues directly aro
 1. Download and install **Lens Studio 5.25.1** (target platform: **Spectacles**).
 2. Clone this repository:
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/hoyongek/BrewSightAR
    cd BrewSightAR
    ```
 3. Launch **Lens Studio 5.25.1**, select **Open Project**, and choose `BrewSightAR.esproj` in the repository root.
