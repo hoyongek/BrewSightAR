@@ -1,0 +1,51 @@
+1
+00:00:00,600 --> 00:00:07,824
+Making a really good V60 pour-over takes focus—fresh beans, a gooseneck kettle, and getting the timing right.
+
+2
+00:00:08,074 --> 00:00:12,994
+The only annoying part? When both hands are full, looking over at your phone timer totally breaks the vibe.
+
+3
+00:00:13,244 --> 00:00:17,660
+So, I popped on my Snap Spectacles and fired up BrewSight AR.
+
+4
+00:00:17,910 --> 00:00:23,838
+Just like that, my whole brewing guide floats right over the V60—completely hands-free.
+
+5
+00:00:24,088 --> 00:00:30,592
+Through the lenses, this warm terracotta ring sits right around the dripper rim to guide the bloom.
+
+6
+00:00:30,842 --> 00:00:37,298
+And the mini HUD stays tucked on the left, so my kettle never gets in the way while I pour.
+
+7
+00:00:38,000 --> 00:00:42,800
+Once the bloom ring shrinks down, a gentle spatial chime lets me know it’s time for Pour One.
+
+8
+00:00:44,200 --> 00:00:49,960
+Then an amber spiral paces my pour in smooth circles from the center out.
+
+9
+00:00:52,000 --> 00:00:59,032
+For Pour Two, it switches to a soft wave cue to keep the flow steady without cluttering the coffee bed.
+
+10
+00:01:05,400 --> 00:01:13,464
+Inside Lens Studio, you can lock the anchor in place, or flip the UI between left and right depending on which hand you pour with.
+
+11
+00:01:14,200 --> 00:01:23,896
+Just pick the 15-gram, 240-mil Bright and Sweet recipe, and cruise through Blooming, Pour One, Pour Two, all the way to Brew Complete.
+
+12
+00:01:28,400 --> 00:01:33,512
+And there you have it—a clean, sweet cup, brewed with zero distractions on SPECS.
+
+13
+00:01:33,800 --> 00:01:36,872
+BrewSight AR. Pour with presence.

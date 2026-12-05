@@ -1,0 +1,53 @@
+- !<AssetImportMetadata/b156813f-397f-4449-bce7-5f9608664168>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 1fe6bb8b-0929-4fc1-a93f-636f874ee162
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 1fe6bb8b-0929-4fc1-a93f-636f874ee162
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> f89a40e7-b50a-49e3-9a16-9e598fb20d0a
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/f89a40e7-b50a-49e3-9a16-9e598fb20d0a>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: b4a37e0c-445b-474b-a423-0593009deab7
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    panelHeightCm: false
+    panelRoot: false
+    panelWidthCm: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - panelRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      panelWidthCm: !<float> 16.000000
+      panelHeightCm: !<float> 12.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input SceneObject panelRoot {"hint":"Authored SetupPanel host SceneObject. Backing and controls are built under it."}'
+    - '// @input float panelWidthCm = 16 {"hint":"Panel width in cm."}'
+    - '// @input float panelHeightCm = 12 {"hint":"Panel height in cm."}'

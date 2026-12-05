@@ -1,0 +1,68 @@
+- !<AssetImportMetadata/da3db297-4348-4241-b70c-06ac67579b0d>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> a9d9e33d-7227-4c6e-8f25-eaa87a99cc26
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> a9d9e33d-7227-4c6e-8f25-eaa87a99cc26
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> db7cbe18-93f7-4e1e-9441-bea4a11caeb0
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/db7cbe18-93f7-4e1e-9441-bea4a11caeb0>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 69dcf212-01bd-4566-bc2d-124fe99afa29
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    anchorHandle: false
+    baseMaterial: false
+    coffeeBed: false
+    dripper: false
+    handleRadiusCm: false
+    server: false
+    standIn: false
+    tabletop: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - standIn: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      tabletop: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      server: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      dripper: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      coffeeBed: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      anchorHandle: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      baseMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      handleRadiusCm: 3.200000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input SceneObject standIn {"hint":"Parent of the tabletop, server, dripper and coffee bed. Toggled by the Stand-in Toggle."}'
+    - '// @input SceneObject tabletop {"hint":"Slot that receives the wood tabletop mesh."}'
+    - '// @input SceneObject server {"hint":"Slot that receives the glass server mesh."}'
+    - '// @input SceneObject dripper {"hint":"Slot that receives the ribbed ceramic V60 dripper mesh."}'
+    - '// @input SceneObject coffeeBed {"hint":"Slot that receives the dark coffee bed disc."}'
+    - '// @input SceneObject anchorHandle {"hint":"Pinch-and-drag handle at the station base. Moves the whole station until locked."}'
+    - '// @input Asset.Material baseMaterial {"hint":"Shared unlit material; cloned and tinted per mesh."}'
+    - '// @input float handleRadiusCm = 3.2 {"hint":"Handle collider radius in cm (target size for pinch)."}'

@@ -1,0 +1,47 @@
+- !<AssetImportMetadata/a05da0f8-f40b-4ab3-a35f-d739677c1495>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 84f9bc34-0d63-4828-9251-468e4093edcf
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 84f9bc34-0d63-4828-9251-468e4093edcf
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> b58c6a7c-82b9-402b-9c53-37ecc848d766
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/b58c6a7c-82b9-402b-9c53-37ecc848d766>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: d840e6c8-03a8-442c-91a6-88325f2318aa
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    chimeVolume: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - chimeVolume: 0.550000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input float chimeVolume = 0.55 {"hint":"Chime volume, 0..1. Kept soft on purpose."}'
